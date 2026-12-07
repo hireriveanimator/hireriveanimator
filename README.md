@@ -4,15 +4,21 @@ I'm a Rive animator and motion designer with **10+ years of experience** and **1
 
 **Hire me:** [hireriveanimator.com](https://hireriveanimator.com/)
 
-## What's here
+## Free tool
 
-Small, working examples that go with my articles on Rive for developers:
+🔍 **[.riv File Inspector](https://hireriveanimator.github.io/riv-file-inspector/)**: drop in a Rive file to list its artboards, state machines, View Models and enums. It runs in your browser.
+
+## Rive examples for developers
+
+Small, working examples that go with my articles on Rive:
 
 | Repo | What it shows | Article |
 |---|---|---|
-| [rive-cli-agent-testing](https://github.com/hireriveanimator/rive-cli-agent-testing) | Test Rive animations headlessly and in CI with the Rive CLI, and let Claude Code or Cursor build the scene | [Rive CLI with Claude Code and Cursor](https://dev.to/hireriveanimator/rive-cli-with-claude-code-and-cursor-build-test-and-ship-rive-animations-from-the-terminal-9hn) |
-
-More examples are on the way, covering inspecting .riv files in JS, Rive splash screens in Flutter, Rive accessibility in React, and a developer/animator handoff checklist.
+| [rive-cli-agent-testing](https://github.com/hireriveanimator/rive-cli-agent-testing) | Rive CLI with Claude Code or Cursor: headless screenshots, toggle tests and CI | [Rive CLI with Claude Code and Cursor](https://dev.to/hireriveanimator/rive-cli-with-claude-code-and-cursor-build-test-and-ship-rive-animations-from-the-terminal-9hn) |
+| [riv-file-inspector](https://github.com/hireriveanimator/riv-file-inspector) | Read a .riv header and list everything inside, in plain JavaScript | [What's Inside a .riv File?](https://dev.to/hireriveanimator/whats-inside-a-riv-file-inspect-artboards-state-machines-and-view-models-in-js-197h) |
+| [rive-flutter-splash-screen](https://github.com/hireriveanimator/rive-flutter-splash-screen) | A Flutter splash screen that waits for your app, driven by Data Binding | [Rive Splash Screen in Flutter](https://dev.to/hireriveanimator/rive-splash-screen-in-flutter-an-animated-launch-that-waits-for-your-app-data-binding-46ee) |
+| [rive-react-accessibility](https://github.com/hireriveanimator/rive-react-accessibility) | Reduced motion, screen reader semantics and keyboard focus in React | [Rive Accessibility in React](https://dev.to/hireriveanimator/rive-accessibility-in-react-reduced-motion-screen-readers-and-keyboard-focus-3ono) |
+| [rive-handoff-checklist](https://github.com/hireriveanimator/rive-handoff-checklist) | 10 things developers and animators should agree on, plus a copy-paste template | [The Rive Handoff Checklist](https://dev.to/hireriveanimator/the-rive-handoff-checklist-10-things-developers-and-animators-should-agree-on-before-the-first-lj8) |
 
 ## Writing
 
