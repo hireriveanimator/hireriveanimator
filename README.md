@@ -14,7 +14,7 @@ Small, working examples that go with my articles on Rive:
 
 | Repo | What it shows | Article |
 |---|---|---|
-| [rive-cli-agent-testing](https://github.com/hireriveanimator/rive-cli-agent-testing) | Rive CLI with Claude Code or Cursor: headless screenshots, toggle tests and CI | [Rive CLI with Claude Code and Cursor](https://dev.to/hireriveanimator/rive-cli-with-claude-code-and-cursor-build-test-and-ship-rive-animations-from-the-terminal-9hn) |
+| [rive-cli-agent-testing](https://github.com/hireriveanimator/rive-cli-agent-testing) | Rive CLI with Claude Code or Cursor: headless screenshots, toggle tests and CI | [Rive CLI with Claude Code and Cursor](https://hireriveanimator.com/rive-cli-claude-code/) |
 | [riv-file-inspector](https://github.com/hireriveanimator/riv-file-inspector) | Read a .riv header and list everything inside, in plain JavaScript | [What's Inside a .riv File?](https://dev.to/hireriveanimator/whats-inside-a-riv-file-inspect-artboards-state-machines-and-view-models-in-js-197h) |
 | [rive-flutter-splash-screen](https://github.com/hireriveanimator/rive-flutter-splash-screen) | A Flutter splash screen that waits for your app, driven by Data Binding | [Rive Splash Screen in Flutter](https://dev.to/hireriveanimator/rive-splash-screen-in-flutter-an-animated-launch-that-waits-for-your-app-data-binding-46ee) |
 | [rive-react-accessibility](https://github.com/hireriveanimator/rive-react-accessibility) | Reduced motion, screen reader semantics and keyboard focus in React | [Rive Accessibility in React](https://dev.to/hireriveanimator/rive-accessibility-in-react-reduced-motion-screen-readers-and-keyboard-focus-3ono) |
@@ -22,7 +22,7 @@ Small, working examples that go with my articles on Rive:
 
 ## Writing
 
-I write about Rive for developers on [dev.to/hireriveanimator](https://dev.to/hireriveanimator).
+I write about Rive for developers on [hireriveanimator.com](https://hireriveanimator.com/rive-news-tutorials/) and [dev.to/hireriveanimator](https://dev.to/hireriveanimator).
 
 ## Work with me
 
