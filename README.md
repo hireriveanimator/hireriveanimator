@@ -14,6 +14,7 @@ Small, working examples that go with my articles on Rive:
 
 | Repo | What it shows | Article |
 |---|---|---|
+| [rive-wordpress-shortcode](https://github.com/hireriveanimator/rive-wordpress-shortcode) | A `[rive]` shortcode for WordPress: .riv uploads, lazy loading and reduced motion | [Rive Animation in WordPress](https://hireriveanimator.com/rive-animation-wordpress/) |
 | [rive-react-data-binding-lists](https://github.com/hireriveanimator/rive-react-data-binding-lists) | Rive Data Binding lists in React: add, remove, update and reorder rows from app state | [Rive Data Binding Lists in React](https://hireriveanimator.com/rive-data-binding-lists-react/) |
 | [rive-cli-agent-testing](https://github.com/hireriveanimator/rive-cli-agent-testing) | Rive CLI with Claude Code or Cursor: headless screenshots, toggle tests and CI | [Rive CLI with Claude Code and Cursor](https://hireriveanimator.com/rive-cli-claude-code/) |
 | [riv-file-inspector](https://github.com/hireriveanimator/riv-file-inspector) | Read a .riv header and list everything inside, in plain JavaScript | [What's Inside a .riv File?](https://dev.to/hireriveanimator/whats-inside-a-riv-file-inspect-artboards-state-machines-and-view-models-in-js-197h) |
