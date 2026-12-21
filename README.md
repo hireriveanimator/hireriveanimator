@@ -14,6 +14,7 @@ Small, working examples that go with my articles on Rive:
 
 | Repo | What it shows | Article |
 |---|---|---|
+| [rive-mcp-setup](https://github.com/hireriveanimator/rive-mcp-setup) | Rive MCP config for Claude Code and Cursor, a script that checks the Editor's MCP server and lists its tools, and prompt templates | [Rive MCP with Claude Code and Cursor](https://hireriveanimator.com/rive-mcp/) |
 | [rive-bones-rig-data-binding](https://github.com/hireriveanimator/rive-bones-rig-data-binding) | A Rive character rig (bones, IK, joystick) driven from JavaScript with Data Binding, plus a rig checklist | [Rive Bones and Rigging Tutorial](https://hireriveanimator.com/rive-bones-rigging-tutorial/) |
 | [rive-wordpress-shortcode](https://github.com/hireriveanimator/rive-wordpress-shortcode) | A `[rive]` shortcode for WordPress: .riv uploads, lazy loading and reduced motion | [Rive Animation in WordPress](https://hireriveanimator.com/rive-animation-wordpress/) |
 | [rive-react-data-binding-lists](https://github.com/hireriveanimator/rive-react-data-binding-lists) | Rive Data Binding lists in React: add, remove, update and reorder rows from app state | [Rive Data Binding Lists in React](https://hireriveanimator.com/rive-data-binding-lists-react/) |
