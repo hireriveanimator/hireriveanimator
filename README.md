@@ -14,6 +14,7 @@ Small, working examples that go with my articles on Rive:
 
 | Repo | What it shows | Article |
 |---|---|---|
+| [rive-react-native-typescript-schemas](https://github.com/hireriveanimator/rive-react-native-typescript-schemas) | Type-safe .riv files in React Native: rive-gen-types schemas, typed Data Binding hooks, URL schemas and a CI check for stale types | [Rive React Native TypeScript Schemas](https://hireriveanimator.com/rive-react-native-typescript-schemas/) |
 | [rive-hiring-test-task-kit](https://github.com/hireriveanimator/rive-hiring-test-task-kit) | A portfolio checklist, a paid test task brief with a runtime contract, and a .riv acceptance check (Rive web runtime) for vetting a Rive animator | [How to Vet a Rive Animator Before You Hire](https://hireriveanimator.com/vet-rive-animator-before-hiring/) |
 | [rive-mcp-setup](https://github.com/hireriveanimator/rive-mcp-setup) | Rive MCP config for Claude Code and Cursor, a script that checks the Editor's MCP server and lists its tools, and prompt templates | [Rive MCP with Claude Code and Cursor](https://hireriveanimator.com/rive-mcp/) |
 | [rive-bones-rig-data-binding](https://github.com/hireriveanimator/rive-bones-rig-data-binding) | A Rive character rig (bones, IK, joystick) driven from JavaScript with Data Binding, plus a rig checklist | [Rive Bones and Rigging Tutorial](https://hireriveanimator.com/rive-bones-rigging-tutorial/) |
